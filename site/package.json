@@ -22,7 +22,7 @@
   "packageManager": "pnpm@12.23.0",
   "type": "module",
   "devDependencies": {
-    "@lucide/svelte": "^1.80.0",
+    "@lucide/svelte": "^1.83.0",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.4.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
